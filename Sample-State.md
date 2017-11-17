@@ -1,5 +1,6 @@
 # Sample State
 
+```js
   {
     entities: {
       artists: {
@@ -32,3 +33,4 @@
       username: "tothemax"
     }
   }
+```
