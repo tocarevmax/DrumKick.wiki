@@ -1,4 +1,4 @@
-# Wireframes & Component Hierarchy
+# Wireframes
 
 ### General
 * App
