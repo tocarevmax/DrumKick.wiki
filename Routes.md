@@ -3,11 +3,9 @@
 ## Frontend Routes
 + `/login`
 + `/signup`
-+ `/feed` - chirp feed, homepage
++ `/feed` - artists feed, homepage
 + `/users/:userId` - user profile
-+ `/chirps/new` - create a chirp
-+ `/chirps/:chirpId` - chirp show
-+ `/chirps/:chirpId/edit` - update a chirp
++ `/artists/:artistId` - artist show
 
 ---
 
@@ -17,13 +15,16 @@
 + `GET /api/users` - returns the user information for the User Search feature
 + `POST /api/users` - sign up
 
-### `chirps`
-+ `GET /api/chirps` - returns relevant chirps (filtered by `data`/`params`)
-+ `GET /api/chirps/:id` - returns chirp
-+ `POST /api/chirps` - creates a chirp
-+ `PATCH /api/chirps/:id` - edit a chirp
-+ `DELETE /api/chirps/:id` - remove a chirp
+### `artists`
++ `GET /api/artists` - returns relevant artists (filtered by `data`/`params`)
++ `GET /api/artists/:id` - returns artist
++ `POST /api/artists` - creates a artist
++ `PATCH /api/artists/:id` - edit a artist
++ `DELETE /api/artists/:id` - remove a artist
 
-### `likes`
-+ `POST /api/likes` - like a chirp
-+ `DELETE /api/likes` - unlike a chirp
+### `concerts`
++ `GET /api/concerts` - returns relevant concerts (filtered by `data`/`params`)
++ `GET /api/concerts/:id` - returns concert
++ `POST /api/concerts` - creates a concert
++ `PATCH /api/concerts/:id` - edit a concert
++ `DELETE /api/concerts/:id` - remove a concert
