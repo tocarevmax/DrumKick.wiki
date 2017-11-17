@@ -2,7 +2,7 @@
 
 DrumKick, a SongKick clone, is a music event discovery website that allows users to track their favorite artists and discover upcoming shows.
 
-1. New account creation, login, and guest/demo login
+## 1. New account creation, login, and guest/demo login
 
 2. A production README
 
