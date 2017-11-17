@@ -6,7 +6,7 @@ DrumKick Live
 
 * [MVP list](https://github.com/tocarevmax/DrumKick/wiki/MVP-List)
 * [Wireframes](https://github.com/tocarevmax/DrumKick/wiki/Wireframes)
-* Component Hierarchy
-* Sample State
-* Routes
-* Schema
+* [Component Hierarchy](https://github.com/tocarevmax/DrumKick/wiki/Component-Hierarchy)
+* [Sample State](https://github.com/tocarevmax/DrumKick/wiki/Sample-State)
+* [Routes](https://github.com/tocarevmax/DrumKick/wiki/Routes)
+* [Schema](https://github.com/tocarevmax/DrumKick/wiki/Schema)
