@@ -1,2 +1,5 @@
-[download](https://raw.githubusercontent.com/tocarevmax/DrumKick_helper_files/master/wireframes/png/01%20Splash%20Page.png)
+[Splash Page](https://raw.githubusercontent.com/tocarevmax/DrumKick_helper_files/master/wireframes/png/01%20Splash%20Page.png)
 ![](https://raw.githubusercontent.com/tocarevmax/DrumKick_helper_files/master/wireframes/png/01%20Splash%20Page.png)
+
+[Splash Page SF Bay Hover Menu](https://raw.githubusercontent.com/tocarevmax/DrumKick_helper_files/master/wireframes/png/02%20Splash%20Page%20SF%20Bay%20Hover%20Menu.png)
+![](https://raw.githubusercontent.com/tocarevmax/DrumKick_helper_files/master/wireframes/png/02%20Splash%20Page%20SF%20Bay%20Hover%20Menu.png)
