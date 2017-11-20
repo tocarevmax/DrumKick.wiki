@@ -12,3 +12,6 @@
 
 [Artist Details](https://raw.githubusercontent.com/tocarevmax/DrumKick_helper_files/master/wireframes/png/05%20Artist%20Details.png)
 ![](https://raw.githubusercontent.com/tocarevmax/DrumKick_helper_files/master/wireframes/png/05%20Artist%20Details.png)
+
+[Session Sign Up](https://raw.githubusercontent.com/tocarevmax/DrumKick_helper_files/master/wireframes/png/06%20Session%20Sign%20Up.png)
+![](https://raw.githubusercontent.com/tocarevmax/DrumKick_helper_files/master/wireframes/png/06%20Session%20Sign%20Up.png)
