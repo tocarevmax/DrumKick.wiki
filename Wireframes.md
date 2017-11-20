@@ -5,4 +5,4 @@
 ![](https://raw.githubusercontent.com/tocarevmax/DrumKick_helper_files/master/wireframes/png/02%20Splash%20Page%20SF%20Bay%20Hover%20Menu.png)
 
 [Splash Page Artist Hover Menu](https://raw.githubusercontent.com/tocarevmax/DrumKick_helper_files/master/wireframes/png/03%20Splash%20Page%20Artist%20Hover%20Menu.png)
-(https://raw.githubusercontent.com/tocarevmax/DrumKick_helper_files/master/wireframes/png/03%20Splash%20Page%20Artist%20Hover%20Menu.png)
+![]((https://raw.githubusercontent.com/tocarevmax/DrumKick_helper_files/master/wireframes/png/03%20Splash%20Page%20Artist%20Hover%20Menu.png))
