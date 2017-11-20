@@ -9,3 +9,6 @@
 
 [Artist Search](https://raw.githubusercontent.com/tocarevmax/DrumKick_helper_files/master/wireframes/png/04%20Artist%20Search.png)
 ![](https://raw.githubusercontent.com/tocarevmax/DrumKick_helper_files/master/wireframes/png/04%20Artist%20Search.png)
+
+[Artist Details](https://raw.githubusercontent.com/tocarevmax/DrumKick_helper_files/master/wireframes/png/05%20Artist%20Details.png)
+![](https://raw.githubusercontent.com/tocarevmax/DrumKick_helper_files/master/wireframes/png/05%20Artist%20Details.png)
