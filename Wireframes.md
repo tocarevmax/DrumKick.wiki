@@ -15,3 +15,6 @@
 
 [Session Sign Up](https://raw.githubusercontent.com/tocarevmax/DrumKick_helper_files/master/wireframes/png/06%20Session%20Sign%20Up.png)
 ![](https://raw.githubusercontent.com/tocarevmax/DrumKick_helper_files/master/wireframes/png/06%20Session%20Sign%20Up.png)
+
+[Session Sign In](https://raw.githubusercontent.com/tocarevmax/DrumKick_helper_files/master/wireframes/png/07%20Session%20Sign%20In.png)
+![](https://raw.githubusercontent.com/tocarevmax/DrumKick_helper_files/master/wireframes/png/07%20Session%20Sign%20In.png)
