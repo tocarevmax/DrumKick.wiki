@@ -55,7 +55,7 @@
   },
   session: {
     id: 33,
-    username: "tothemax"
+    username: "FlyingEagle"
   }
 }
 ```
