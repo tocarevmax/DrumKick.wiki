@@ -6,15 +6,27 @@
     * MainPage (all other Components are rendered inside here)
     * Footer
 
-### Session Form
+### NavBar
+* NavLinks
+* SessionLinks
+
+### SessionForm
 * SessionFormContainer
     * SessionForm
 
 ### MainPage
-* Search Bar
-* UserFeedContainer
-    *UserFeed
+* SearchBar
+* DashboardContainer
+    *Dashboard
 
-### Artist Show
+### ArtistShow
 * ArtistShowContainer
     * ArtistShow
+
+### ArtistSearch
+* ArtistSearchContainer
+    * ArtistSearch
+
+### ConcertShow
+* ConcertShowContainer
+    * ConcertShow
