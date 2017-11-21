@@ -14,6 +14,10 @@
 ### `users`
 + `POST /api/users` - sign up
 
+### `sessions`
++ `POST /api/session` - log in
++ `DELETE /api/session` - log out
+
 ### `artists`
 + `GET /api/artists` - returns relevant artists (filtered by `data`/`params`)
 + `GET /api/artists/:id` - returns artist
