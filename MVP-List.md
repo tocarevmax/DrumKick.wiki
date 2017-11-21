@@ -8,25 +8,26 @@ DrumKick, a [SongKick](https://www.songkick.com) clone, is a music event discove
 
 ### 3. Hosting on Heroku
 
-### 4. Search
+### 4. Search & Seed
 * Users can search for their favorite artists
+* Artists table to be seeded using real-life data fetched from Ticketmaster API. 
+* Adequate styling
+* Smooth, bug-free navigation
+
+### 5. View & Track Artist
+* Users can see detailed information on each found artist and all of their upcoming concerts
+* Users are able to track their favorite artists, triggering user-artist association pushed to the database
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-### 5. Artist Page
-* Users see detailed information on each found artist and their upcoming concerts
+### 6. View Concert Details
+* Users are able to view detailed information on specific concerts of interest.
+* Concert table to be seeded using real-life data fetched from Ticketmaster API. 
 * Adequate styling
 * Smooth, bug-free navigation
-* Adequate and appropriate seeds to demonstrate the feature
 
-### 6. Track Artist
-* Persists user-artist association to the database
-* Adequate styling
-* Smooth, bug-free navigation
-* Adequate and appropriate seeds to demonstrate the feature
-
-### 7. Users Feed
+### 7. User Feed
 * Users have a private dashboard that shows upcoming concerts of their tracked artists in sequential order.
 * Adequate styling
 * Smooth, bug-free navigation
