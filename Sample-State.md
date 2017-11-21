@@ -26,7 +26,7 @@
         name: "JAY-Z",
         image_url: "https://s1.ticketm.net/dam/a/908/62a36fb6-781e-42cf-8e2d-2c4f4058a908_64331_RETINA_PORTRAIT_16_9.jpg",
         tm_url: "http://www.ticketmaster.com/artist/894191",
-        upcoming_events: 0
+        upcoming_events: 31
       }
     },
     concerts: { 
