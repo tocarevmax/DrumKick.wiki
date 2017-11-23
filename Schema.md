@@ -48,6 +48,8 @@
 | `image_url`          | string     | not null                      |
 | `locale`             | string     | not null                      |
 | `venue_name`         | string     | not null                      |
+| `venue_lat`          | string     | not null                      |
+| `venue_long`         | string     | not null                      |
 | `venue_address`      | string     | not null                      |
 | `price_range`        | string     | not null                      |
 | `created_at`         | datetime  | not null                       |
