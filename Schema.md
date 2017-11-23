@@ -37,6 +37,7 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
+| `artist_id`          | integer   | not null, foreign key          |
 | `tm_id`              | string    | not null                       |
 | `tm_attraction_id`   | string    | not null                       |
 | `name`               | string    | not null                       |
@@ -56,3 +57,4 @@
 | `updated_at`         | datetime  | not null                       |
 
 + `tm_id` references `Ticketmaster's event id`  
++ concert belongs to an artist
