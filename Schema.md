@@ -40,6 +40,7 @@
 | `tm_id`              | string    | not null                       |
 | `name`               | string    | not null                       |
 | `tm_url`             | string     | not null                      |
+| `date_time`          | string     | not null                      |
 | `local_date`         | string     | not null                      |
 | `local_time`         | string     | not null                      |
 | `timezone`           | string     | not null                      |
