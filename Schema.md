@@ -38,6 +38,7 @@
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `tm_id`              | string    | not null                       |
+| `tm_attraction_id`   | string    | not null                       |
 | `name`               | string    | not null                       |
 | `tm_url`             | string     | not null                      |
 | `date_time`          | string     | not null                      |
