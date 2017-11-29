@@ -2,7 +2,7 @@ Welcome to the DrumKick wiki!
 
 # DrumKick Design Documents
 
-[DrumKick Live](https://drumkick.herokuapp.com)
+<a href="https://drumkick.herokuapp.com" target="_blank">DrumKick Live</a>
 
 * [MVP list](https://github.com/tocarevmax/DrumKick/wiki/MVP-List)
 * [Wireframes](https://github.com/tocarevmax/DrumKick/wiki/Wireframes)
